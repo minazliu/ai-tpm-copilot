@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">AI TPM Copilot input flow</title>
+  <desc id="desc">A demo view showing a GitHub issues URL being pasted into the app and converted into an action sheet.</desc>
+  <rect width="1400" height="760" fill="#f6f4ef"/>
+  <rect x="70" y="54" width="1260" height="640" rx="10" fill="#ffffff" stroke="#d8ded8"/>
+
+  <rect x="70" y="54" width="1260" height="86" rx="10" fill="#17211f"/>
+  <text x="118" y="109" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" font-weight="700">GitHub Issue Action Sheet</text>
+
+  <text x="118" y="190" fill="#65706d" font-family="Arial, sans-serif" font-size="20">Paste a public GitHub issues URL and generate a TPM-ready triage table.</text>
+  <rect x="118" y="230" width="920" height="58" rx="8" fill="#f9faf7" stroke="#d8ded8"/>
+  <text x="144" y="266" fill="#17211f" font-family="Arial, sans-serif" font-size="18">https://github.com/microsoft/vscode/issues?q=is:issue state:open label:bug</text>
+  <rect x="1058" y="230" width="190" height="58" rx="8" fill="#0f766e"/>
+  <text x="1104" y="266" fill="#ffffff" font-family="Arial, sans-serif" font-size="19" font-weight="700">Generate</text>
+  <text x="118" y="326" fill="#65706d" font-family="Arial, sans-serif" font-size="16">No GitHub token required. Optional server-side token improves rate limits.</text>
+
+  <rect x="118" y="390" width="1164" height="220" rx="8" fill="#ffffff" stroke="#d8ded8"/>
+  <text x="144" y="432" fill="#17211f" font-family="Arial, sans-serif" font-size="20" font-weight="700">Bug Priorities</text>
+  <line x1="144" y1="458" x2="1256" y2="458" stroke="#d8ded8"/>
+
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#17211f">
+    <text x="144" y="488">P</text>
+    <text x="210" y="488">Impact</text>
+    <text x="635" y="488">Action</text>
+    <text x="950" y="488">Fix / Update</text>
+  </g>
+  <line x1="144" y1="506" x2="1256" y2="506" stroke="#d8ded8"/>
+
+  <g font-family="Arial, sans-serif" font-size="16" fill="#65706d">
+    <text x="144" y="538" fill="#115e59" font-weight="700">P0</text>
+    <text x="210" y="538">Showstopper, customer or revenue blocker</text>
+    <text x="635" y="538">Drop other work and fix ASAP</text>
+    <text x="950" y="538">Patch ASAP, update every 24h</text>
+
+    <text x="144" y="572" fill="#115e59" font-weight="700">P1</text>
+    <text x="210" y="572">Critical bug, no workaround</text>
+    <text x="635" y="572">Fix after open P0s</text>
+    <text x="950" y="572">Upcoming release, update every 3 business days</text>
+  </g>
+
+  <path d="M608 650h156" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M746 636l26 14-26 14" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="490" y="704" fill="#17211f" font-family="Arial, sans-serif" font-size="24" font-weight="700">Public GitHub issues -> TPM action sheet</text>
+</svg>

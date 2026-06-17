@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" role="img" aria-labelledby="title desc">
+  <title id="title">Generated action sheet demo</title>
+  <desc id="desc">A demo action sheet table with priority, owner, dates, workload size, status, risk score, next step, and rationale columns.</desc>
+  <rect width="1600" height="820" fill="#f6f4ef"/>
+  <rect x="48" y="42" width="1504" height="736" rx="10" fill="#ffffff" stroke="#d8ded8"/>
+
+  <text x="78" y="92" fill="#65706d" font-family="Arial, sans-serif" font-size="15" font-weight="700">GENERATED OUTPUT</text>
+  <text x="78" y="126" fill="#17211f" font-family="Arial, sans-serif" font-size="30" font-weight="700">Action Sheet</text>
+  <text x="78" y="156" fill="#65706d" font-family="Arial, sans-serif" font-size="16">Sorted by priority first, then risk score. Click any table cell to edit the draft.</text>
+
+  <rect x="78" y="190" width="1444" height="52" fill="#ecefed"/>
+  <g fill="#17211f" font-family="Arial, sans-serif" font-size="14" font-weight="700">
+    <text x="94" y="222">P</text>
+    <text x="148" y="222">Item</text>
+    <text x="430" y="222">Owner</text>
+    <text x="548" y="222">Open Date</text>
+    <text x="662" y="222">Latest</text>
+    <text x="760" y="222">Size</text>
+    <text x="834" y="222">Status</text>
+    <text x="924" y="222">Risk Score</text>
+    <text x="1060" y="222">Next Step</text>
+    <text x="1356" y="222">Rationale</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-size="14">
+    <rect x="78" y="242" width="1444" height="112" fill="#ffffff" stroke="#d8ded8"/>
+    <text x="94" y="306" fill="#17211f" font-weight="700">P0</text>
+    <text x="148" y="282" fill="#115e59" font-weight="700">Token refresh fails</text>
+    <text x="148" y="306" fill="#115e59" font-weight="700">for enterprise auth</text>
+    <text x="148" y="330" fill="#65706d">Customer login impact</text>
+    <text x="430" y="306" fill="#26312f">identity</text>
+    <text x="548" y="306" fill="#26312f">06/05/26</text>
+    <text x="662" y="306" fill="#26312f">2 days ago</text>
+    <text x="760" y="306" fill="#26312f" font-weight="700">L</text>
+    <rect x="824" y="262" width="58" height="40" fill="#d83b31"/>
+    <text x="847" y="288" fill="#111111" font-weight="700">R</text>
+    <rect x="914" y="279" width="112" height="34" rx="17" fill="#fde8e5"/>
+    <text x="934" y="301" fill="#b42318" font-weight="700">91% High</text>
+    <text x="1060" y="280" fill="#26312f">Confirm auth owner, ETA, and affected versions.</text>
+    <text x="1060" y="304" fill="#26312f">Track patch validation before closure.</text>
+    <text x="1356" y="280" fill="#65706d">Security/auth</text>
+    <text x="1356" y="304" fill="#65706d">impact drives</text>
+    <text x="1356" y="328" fill="#65706d">P0/R.</text>
+
+    <rect x="78" y="354" width="1444" height="112" fill="#ffffff" stroke="#d8ded8"/>
+    <text x="94" y="418" fill="#17211f" font-weight="700">P1</text>
+    <text x="148" y="394" fill="#115e59" font-weight="700">Regression causes crash</text>
+    <text x="148" y="418" fill="#115e59" font-weight="700">on startup</text>
+    <text x="148" y="442" fill="#65706d">Reliability release risk</text>
+    <text x="430" y="418" fill="#26312f">desktop</text>
+    <text x="548" y="418" fill="#26312f">06/11/26</text>
+    <text x="662" y="418" fill="#26312f">Today</text>
+    <text x="760" y="418" fill="#26312f" font-weight="700">M</text>
+    <rect x="824" y="374" width="58" height="40" fill="#fff94f"/>
+    <text x="847" y="400" fill="#111111" font-weight="700">Y</text>
+    <rect x="914" y="391" width="124" height="34" rx="17" fill="#fff1d6"/>
+    <text x="930" y="413" fill="#9a5b05" font-weight="700">64% Medium</text>
+    <text x="1060" y="392" fill="#26312f">Use the repro as the acceptance check.</text>
+    <text x="1060" y="416" fill="#26312f">Post fix ETA and validation result.</text>
+    <text x="1356" y="392" fill="#65706d">Regression/crash</text>
+    <text x="1356" y="416" fill="#65706d">signals active</text>
+    <text x="1356" y="440" fill="#65706d">risk.</text>
+
+    <rect x="78" y="466" width="1444" height="112" fill="#ffffff" stroke="#d8ded8"/>
+    <text x="94" y="530" fill="#17211f" font-weight="700">P2</text>
+    <text x="148" y="506" fill="#115e59" font-weight="700">Settings panel visual</text>
+    <text x="148" y="530" fill="#115e59" font-weight="700">alignment issue</text>
+    <text x="148" y="554" fill="#65706d">Bug with workaround</text>
+    <text x="430" y="530" fill="#26312f">ui</text>
+    <text x="548" y="530" fill="#26312f">06/13/26</text>
+    <text x="662" y="530" fill="#26312f">4 days ago</text>
+    <text x="760" y="530" fill="#26312f" font-weight="700">S</text>
+    <rect x="824" y="486" width="58" height="40" fill="#79aa5d"/>
+    <text x="847" y="512" fill="#111111" font-weight="700">G</text>
+    <rect x="914" y="503" width="100" height="34" rx="17" fill="#ddf4e7"/>
+    <text x="934" y="525" fill="#207a45" font-weight="700">31% Low</text>
+    <text x="1060" y="504" fill="#26312f">Verify expected behavior and close with</text>
+    <text x="1060" y="528" fill="#26312f">maintainer confirmation.</text>
+    <text x="1356" y="504" fill="#65706d">Low impact,</text>
+    <text x="1356" y="528" fill="#65706d">small scope.</text>
+  </g>
+
+  <rect x="78" y="635" width="160" height="42" rx="8" fill="#f9faf7" stroke="#d8ded8"/>
+  <text x="106" y="661" fill="#115e59" font-family="Arial, sans-serif" font-size="16" font-weight="700">Export CSV</text>
+  <text x="268" y="662" fill="#65706d" font-family="Arial, sans-serif" font-size="16">CSV export includes reviewer edits.</text>
+</svg>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GitHub Issue Action Sheet</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="intro" aria-label="GitHub issue triage">
+        <div class="intro-copy">
+          <div class="product-mark">
+            <span class="mark">TPM</span>
+            <span>AI TPM Copilot</span>
+          </div>
+          <h1>GitHub Issue Action Sheet</h1>
+          <p>Paste a public GitHub issues URL and generate a TPM-ready triage table.</p>
+        </div>
+
+        <form class="url-form" id="githubForm">
+          <label for="githubUrl">GitHub issues URL</label>
+          <div class="url-row">
+            <input id="githubUrl" type="url" required placeholder="https://github.com/microsoft/vscode/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug">
+            <button class="button" id="importGithub" type="submit">Generate Table</button>
+          </div>
+          <p class="helper" id="githubStatus">No GitHub token is required. For higher rate limits, run locally with a server-side GITHUB_TOKEN.</p>
+        </form>
+      </section>
+
+      <section class="status-guide" aria-label="Status definitions">
+        <div class="guide-card green">
+          <strong>G = Green</strong>
+          <span>On track, little to no impact, or resolved.</span>
+        </div>
+        <div class="guide-card yellow">
+          <strong>Y = Yellow</strong>
+          <span>Acceptable impact, under control, with line of sight back to green.</span>
+        </div>
+        <div class="guide-card red">
+          <strong>R = Red</strong>
+          <span>Severe impact, off track, and/or help needed.</span>
+        </div>
+      </section>
+
+      <section class="priority-sla" aria-label="Priority SLA definitions">
+        <div class="sla-title">Bug Priorities</div>
+        <div class="sla-grid">
+          <div class="sla-head">P</div>
+          <div class="sla-head">Impact</div>
+          <div class="sla-head">Action</div>
+          <div class="sla-head">Fix / Update</div>
+          <div class="sla-p">P0</div>
+          <div>Showstopper, customer or revenue blocker</div>
+          <div>Drop other work and fix ASAP</div>
+          <div>Patch ASAP, update every 24h</div>
+          <div class="sla-p">P1</div>
+          <div>Critical bug, no workaround</div>
+          <div>Fix after open P0s</div>
+          <div>Upcoming release, update every 3 business days</div>
+          <div class="sla-p">P2</div>
+          <div>Bug with workaround</div>
+          <div>Prioritize after P1s</div>
+          <div>Do not delay beyond 1 release cadence</div>
+          <div class="sla-p">P3</div>
+          <div>Nice-to-have or visual issue</div>
+          <div>Backlog after higher priority work</div>
+          <div>No fixed SLA; manage tech debt</div>
+        </div>
+      </section>
+
+      <section class="definition-table" aria-label="Workload size definitions">
+        <div class="sla-title">Workload Size</div>
+        <div class="workload-grid">
+          <div class="sla-head">Size</div>
+          <div class="sla-head">Definition</div>
+          <div class="sla-head">Planning Signal</div>
+          <div class="sla-p">S</div>
+          <div>Small scoped fix, docs, typo, config, or isolated UI issue</div>
+          <div>Usually 1 owner, low validation surface</div>
+          <div class="sla-p">M</div>
+          <div>Single-team code change with normal validation</div>
+          <div>Fits in current sprint</div>
+          <div class="sla-p">L</div>
+          <div>Cross-area change, regression, performance, or deeper investigation</div>
+          <div>Needs explicit owner and validation plan</div>
+          <div class="sla-p">XL</div>
+          <div>Architecture, migration, release blocker, or multi-team dependency</div>
+          <div>Needs milestone plan and stakeholder alignment</div>
+        </div>
+      </section>
+
+      <section class="summary" id="triageSummary" aria-label="TPM triage summary"></section>
+
+      <section class="sheet" aria-label="Generated action sheet">
+        <div class="sheet-header">
+          <div>
+            <p class="eyebrow">Generated Output</p>
+            <h2>Action Sheet</h2>
+            <p class="sheet-note">Sorted by priority first, then risk score. Click any table cell to edit the AI draft.</p>
+          </div>
+          <button class="small-button" id="exportCsv" type="button" disabled>Export CSV</button>
+        </div>
+
+        <div class="empty-state" id="emptyState">
+          Paste a GitHub issues URL above to generate the table.
+        </div>
+
+        <div class="table-wrap" id="tableWrap" hidden>
+          <table>
+            <thead>
+              <tr>
+                <th>P</th>
+                <th>Item</th>
+                <th>Owner</th>
+                <th>Open Date</th>
+                <th>Latest Comment</th>
+                <th>Workload Size</th>
+                <th>Status</th>
+                <th>Risk Score</th>
+                <th>Next Step</th>
+                <th>Rationale</th>
+              </tr>
+            </thead>
+            <tbody id="actionSheetBody"></tbody>
+          </table>
+        </div>
+
+        <div class="export-panel" id="exportPanel" hidden>
+          <div class="export-panel-header">
+            <div>
+              <p class="eyebrow">CSV Export</p>
+              <h3>Ready to download or copy</h3>
+            </div>
+            <div class="export-actions">
+              <a class="small-button download-link" id="downloadCsv" download="github-action-sheet.csv">Download CSV</a>
+              <button class="small-button" id="copyCsv" type="button">Copy CSV</button>
+            </div>
+          </div>
+          <textarea id="csvPreview" readonly aria-label="CSV preview"></textarea>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js?v=20260617-status-top-align"></script>
+  </body>
+</html>

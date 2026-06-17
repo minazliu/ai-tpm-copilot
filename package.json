@@ -1,0 +1,16 @@
+{
+  "name": "ai-tpm-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI TPM Copilot that converts public GitHub issues into an editable action sheet.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "tpm",
+    "github-issues",
+    "action-sheet",
+    "ai-copilot"
+  ],
+  "license": "MIT"
+}
